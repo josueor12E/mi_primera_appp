@@ -66,6 +66,14 @@ class _DetailViewState extends State<DetailView> {
               Text('${curso.horas} horas'),
             ],
           ),
+          const SizedBox(height: 8),
+          Row(
+            children: [
+              const Icon(Icons.laptop),
+              const SizedBox(width: 8),
+              Chip(label: Text(curso.modalidad)),
+            ],
+          ),
           const Divider(height: 32),
           Text(
             curso.descripcion,
